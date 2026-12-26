@@ -11,6 +11,7 @@ Ce document regroupe toutes les procédures pour démarrer Tranche AI, créer vo
 - **Lancer la barre vocale flottante** : exécutez `start-tranche-overlay.bat`.
 - **Redémarrer ou arrêter** : utilisez `restart-tranche.bat` ou `stop-tranche.bat`.
 - **Accéder aux paramètres** : cliquez sur l'icône engrenage en haut à droite.
+- **Note Docker** : les fichiers `Dockerfile` et `docker-compose.yml` du dépôt ne sont **pas utilisés sur Windows** en usage normal. Ils sont optionnels et servent uniquement à déployer le serveur web sur Linux, macOS, un NAS ou Docker Desktop (sans les fonctions natives Windows comme Pilot Windows, la barre vocale ou Claude Code CLI).
 
 ### Sur Android (APK autonome)
 - **Installation** : installez la dernière release `Tranche-AI-vX.Y.Z.apk` depuis GitHub (`Tranche-X1/tranche-ai-android`).
